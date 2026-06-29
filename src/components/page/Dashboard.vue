@@ -2,9 +2,7 @@
 
 <template>
 
-<Navbar></Navbar>
 
-<Sidebar></Sidebar>
   <!-- Content Wrapper. Contains page content -->
   <div class="content-wrapper" style="min-height: 662.4px;">
     <!-- Content Header (Page header) -->
@@ -92,18 +90,10 @@
   </div>
   <!-- /.content-wrapper -->
 
-  <ControlSidebar></ControlSidebar>
-  <Footer></Footer>
+  
 
 
 
 </template>
 
-<script setup >
-import Navbar from '@/components/includes/Navbar.vue';
-import Sidebar from '@/components/includes/Sidebar.vue';
-import ControlSidebar from '@/components/includes/ControlSidebar.vue';
-import Footer from '@/components/includes/Footer.vue';
-
-</script>
 
