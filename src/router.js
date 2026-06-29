@@ -6,17 +6,17 @@ import { createRouter, createWebHistory } from "vue-router";
 const routes = [
   {
     path: "/",
-    mane: "SignIn",
+    name: "SignIn",
     component: SignIn,
   },
   {
     path: "/signup",
-    mane: "SignUp",
+    name: "SignUp",
     component: SignUp,
   },
   {
     path: "/dashboard",
-    mane: "Dashboard",
+    name: "Dashboard",
     component: Dashboard,
   },
   {
