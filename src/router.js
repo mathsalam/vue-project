@@ -1,0 +1,31 @@
+import SignIn from "@/components/auth/SignIn.vue";
+import SignUp from "@/components/auth/SignUp.vue";
+import Dashboard from "@/components/page/Dashboard.vue";
+
+import { createRouter, createWebHistory } from "vue-router";
+const routes = [
+  {
+    path: "/",
+    mane: "SignIn",
+    component: SignIn,
+  },
+  {
+    path: "/signup",
+    mane: "SignUp",
+    component: SignUp,
+  },
+  {
+    path: "/dashboard",
+    mane: "Dashboard",
+    component: Dashboard,
+  },
+  {
+    path: "/:path(.*)*",
+    redirect: { name: "SignIn" },
+  },
+];
+const router = createRouter({
+  history: createWebHistory(),
+  routes: routes,
+});
+export default router;
