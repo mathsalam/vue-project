@@ -45,13 +45,14 @@
               </div>
               <!-- /.col -->
               <div class="col-4">
-                <button
+                <router-link
+                  :to="{ name: 'Dashboard' }"
                   type="submit"
                   class="btn btn-primary btn-block"
                   fdprocessedid="1t909e"
                 >
                   Sign In
-                </button>
+                </router-link>
               </div>
               <!-- /.col -->
             </div>
@@ -71,9 +72,7 @@
             <a href="forgot-password.html">I forgot my password</a>
           </p>
           <p class="mb-0">
-            <a href="register.html" class="text-center"
-              >Register a new membership</a
-            >
+            <router-link :to="{name:'SignUp'}" class="text-center">Register a new membership</router-link>
           </p>
         </div>
         <!-- /.card-body -->
@@ -82,4 +81,3 @@
     </div>
   </div>
 </template>
-

@@ -15,14 +15,14 @@ import { RouterLink } from 'vue-router';
     <!-- Sidebar -->
     <div class="sidebar">
       <!-- Sidebar user panel (optional) -->
-      <div class="user-panel mt-3 pb-3 mb-3 d-flex">
+      <router-link :to="{name:'Profile'}" class="user-panel mt-3 pb-3 mb-3 d-flex">
         <div class="image">
-          <!--<img src="dist/img/user2-160x160.jpg" class="img-circle elevation-2" alt="User Image">-->
+          <img src="@/assets/profile2.jpg" class="img-circle elevation-2" alt="User Image">
         </div>
         <div class="info">
           <a href="#" class="d-block">Alexander Pierce</a>
         </div>
-      </div>
+      </router-link>
 
       <!-- SidebarSearch Form -->
       <div class="form-inline">
@@ -39,40 +39,7 @@ import { RouterLink } from 'vue-router';
       <!-- Sidebar Menu -->
       <nav class="mt-2">
         <ul class="nav nav-pills nav-sidebar flex-column" data-widget="treeview" role="menu" data-accordion="false">
-          <!-- Add icons to the links using the .nav-icon class
-               with font-awesome or any other icon font library -->
-          <li class="nav-item menu-open">
-            <a href="#" class="nav-link active">
-              <i class="nav-icon fas fa-tachometer-alt"></i>
-              <p>
-                Starter Pages
-                <i class="right fas fa-angle-left"></i>
-              </p>
-            </a>
-            <ul class="nav nav-treeview">
-              <li class="nav-item">
-                <a href="#" class="nav-link active">
-                  <i class="far fa-circle nav-icon"></i>
-                  <p>Active Page</p>
-                </a>
-              </li>
-              <li class="nav-item">
-                <a href="#" class="nav-link">
-                  <i class="far fa-circle nav-icon"></i>
-                  <p>Inactive Page</p>
-                </a>
-              </li>
-            </ul>
-          </li>
-          <li class="nav-item">
-            <a href="#" class="nav-link">
-              <i class="nav-icon fas fa-th"></i>
-              <p>
-                Simple Link
-                <span class="right badge badge-danger">New</span>
-              </p>
-            </a>
-          </li>
+      
 
            <li class="nav-item">
             <RouterLink :to="{name: 'Dashboard'}" class="nav-link">
@@ -84,13 +51,20 @@ import { RouterLink } from 'vue-router';
             </RouterLink>
           </li>
 
-           <li class="nav-item">
+          <li class="nav-item">
             <RouterLink :to="{name: 'Profile'}" class="nav-link">
-              <i class="nav-icon fas fa-th"></i>
+              <i class="nav-icon fas fa-user"></i>
               <p>
                 Profile
                 <span class="right badge badge-danger">New</span>
               </p>
+            </RouterLink>
+          </li>
+
+          <li class="nav-item">
+            <RouterLink :to="{name: 'Contact'}" class="nav-link">
+              <i class="nav-icon fas fa-envelope"></i>
+              <p>Contact</p>
             </RouterLink>
           </li>
         </ul>

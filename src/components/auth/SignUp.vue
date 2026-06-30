@@ -75,7 +75,7 @@
 
           
           <p class="mb-0">
-            <a href="register.html" class="text-center">Already has an account (Sign In)</a>
+            <router-link :to="{name:'SignIn'}" class="text-center">Already has an account (Sign In)</router-link>
           </p>
         </div>
         <!-- /.card-body -->
