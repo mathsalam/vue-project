@@ -51,13 +51,13 @@
               </div>
               <!-- /.col -->
               <div class="col-4">
-                <button
+                <router-link  :to="{name:'SignIn'}"
                   type="submit"
                   class="btn btn-primary btn-block"
                   fdprocessedid="1t909e"
                 >
                   Sign Up
-                </button>
+                </router-link>
               </div>
               <!-- /.col -->
             </div>
